@@ -1,0 +1,28 @@
+{
+  "name": "solguard-seeker",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "android:prebuild": "expo prebuild --platform android",
+    "start": "expo start"
+  },
+  "dependencies": {
+    "expo": "~58.0.20",
+    "react": "19.3.0",
+    "react-native": "0.88.0",
+    "react-native-safe-area-context": "~5.10.1",
+    "@solana-mobile/mobile-wallet-adapter-protocol-web3js": "3.0.2",
+    "@solana/web3.js": "1.99.0",
+    "bs58": "^6.0.0",
+    "buffer": "^6.0.3",
+    "fast-text-encoding": "^1.0.6",
+    "react-native-get-random-values": "^1.11.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  }
+}

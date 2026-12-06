@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "SolGuard Pocket",
+    "slug": "solguard-seeker",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "solguardpocket",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.solguard.seeker",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "backgroundColor": "#101416"
+      }
+    },
+    "icon": "./assets/icon.png"
+  }
+}
